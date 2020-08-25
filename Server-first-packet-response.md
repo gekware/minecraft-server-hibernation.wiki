@@ -1,6 +1,6 @@
 ## Predefined motd and image
 
-#### This is an example of captured data (after the client request server info (with packet ending with \x01 or \x01\x01\x00)):
+#### This is an example of captured data (after the client request server info (with packet ending with `\x01` or `\x01\x01\x00`)):
 `b'\xf8W\x00\xf5W{"description":{"text":"\xc2\xa7fServer status:\xc2\xa7r\\n \xc2\xa7b\xc2\xa7l\xc2\xa7oHIBERNATING"},"players":{"max":20,"online":0},"version":{"name":"1.16.2","protocol":751},"favicon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAgK0lEQVR42uV7CViV55l2kqbpdJqmmWliXGJEURDZOez7DgcO+77KKgKKgvsSg1uioHFhURDTdNJOO1unaWI2474 ... }'`
 
 <details><summary>view complete captured data</summary>
