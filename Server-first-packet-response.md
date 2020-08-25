@@ -29,7 +29,7 @@ _this method is implemented for the client loading screen message when the serve
 #### **INFO**:
 message = messageOfLenght_11181  
 header captured = `b'\xb0\x57\x00\xad\x57'`  
-header theoretical = `b'\xb0\x2b\x00\xad\x2b'` _(bytes are in the "little" format) (b0 = ad + len(\x00\xad\x2b))_  
+header theoretical = `b'\xb0\x2b\x00\xad\x2b'` _(bytes are in the "little" format) (b0 = ad + len(`\x00\xad\x2b`))_  
 
 **forth and fifth bytes:**
 |operator|  byte  |  byte  |      comment      | int |
