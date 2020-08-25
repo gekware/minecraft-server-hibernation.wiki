@@ -73,7 +73,7 @@ server: `sends info`
 client: `ping request `  
 server `ping response `
 
-
 ***
 
+issue: [link](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/issues/23)  
 Implemented in commit: [8ededa2](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/commit/8ededa2c27548ee0dae00e32224c2536ab1e20e3) (release 6.9)
