@@ -1,6 +1,7 @@
-## Predefined motd and image
+## 1) Predefined motd and image
 
-#### This is an example of captured data (after the client request server info (with packet ending with `\x01` or `\x01\x01\x00`)):
+#### This is an example of captured data (after the [client server info request](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/wiki/Client-first-packet-request#client-server-info-request)):
+
 `b'\xf8W\x00\xf5W{"description":{"text":"\xc2\xa7fServer status:\xc2\xa7r\\n \xc2\xa7b\xc2\xa7l\xc2\xa7oHIBERNATING"},"players":{"max":20,"online":0},"version":{"name":"1.16.2","protocol":751},"favicon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAgK0lEQVR42uV7CViV55l2kqbpdJqmmWliXGJEURDZOez7DgcO+77KKgKKgvsSg1uioHFhURDTdNJOO1unaWI2474 ... }'`
 
 <details><summary>view complete captured data</summary>
@@ -14,8 +15,8 @@ b'\xf8W\x00\xf5W{"description":{"text":"\xc2\xa7fServer status:\xc2\xa7r\\n     
 </details>
 
 There are 2 main parts in this message:
-1. header
-2. json data
+1. header (explained below)
+2. json data (self explanatory)
 
 ### Header calculation:
 
@@ -59,13 +60,13 @@ header theoretical = `b'\xb0\x2b\x00\xad\x2b'` _(bytes are in the "little" forma
 
 ***
 
-## Ping response:
+## 2) Ping response:
 
 after the server has answered with the server info the client sends a packet similar to this:  
 `\t\x01\x00\x00\x00\x00\x00\x06t\xfa` (_the last 3 bytes are random_)  
 The server needs to take the whole packet and send it again to the client (the client will calculate the time of flight and display it)
 
-### cases in which client packet terminates with `\x01` or `\x01\x01\x00`:
+### cases in which client packet terminates with `\x01` or `\x01\x01\x00` (look here: [client server info request](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/wiki/Client-first-packet-request#client-server-info-request)):
 
 1. the server needs to read an additional packet (`\x01\x00`) before receiving the ping request  
 2. the server needs to read the following packet to get the ping request packet)
