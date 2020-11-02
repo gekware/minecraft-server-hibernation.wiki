@@ -1,3 +1,6 @@
+version: 1.16.3  
+protocol: 753
+
 ### client "server info" request:
 
 * `b'\x10\x00\xc2\x04\t127.0.0.1c\xdd\x01'`  
