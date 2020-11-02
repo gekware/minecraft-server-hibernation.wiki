@@ -8,11 +8,13 @@
 
 -----
 
-This is a Golang script to start a minecraft server on request and stop it when there are no player online
+### This is a Golang script to start a minecraft server on request and stop it when there are no player online
 
 The program supports minecraft vanilla and modded on linux and windows!
 
-Please take a look at the wiki to learn more about what's behind the code and how minecraft works!
+_Please take a look at the wiki to learn more about what's behind the code and how minecraft works!_
+
+-----
 
 ### CREDITS:  
 
