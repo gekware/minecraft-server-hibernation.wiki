@@ -6,52 +6,14 @@
 
 [![mvsh - logo](https://user-images.githubusercontent.com/53654579/90397372-09a9df80-e098-11ea-925c-29e9bdfc0b48.png)](https://github.com/gekigek99/minecraft-vanilla-server-hibernation)  
 
-Version 9.9 (Python - Go)
-
 -----
 
-### INSTRUCTIONS:
-This is a simple Python script to start a minecraft server on request and stop it when there are no player online.
-How to use:
-1. Install your desired minecraft server
-2. "server-port" parameter in "server.properties" should be 25565
-3. Edit the parameters in config.json as needed (*check definitions*):
-    - startMinecraftServerLin or startMinecraftServerWin
-    - stopMinecraftServerLin or stopMinecraftServerWin
-    - minecraftServerStartupTime
-    - timeBeforeStoppingEmptyServer 
-4. on the server: open port 25555 (example: [ufw firewall](https://www.configserverfirewall.com/ufw-ubuntu-firewall/ubuntu-firewall-open-port/))
-5. on the router: forward port 25555 to server ([tutorial](https://www.wikihow.com/Open-Ports#Opening-Router-Firewall-Ports))
-6. you can connect to the server through port 25555
+This is a Golang script to start a minecraft server on request and stop it when there are no player online
 
-(remember to run the script at reboot)
+The program supports minecraft vanilla and modded on linux and windows!
 
-### DEFINITIONS:
-Commands to start and stop minecraft server:
-```yaml
-# only text in parethesis needs to be modified
-"startMinecraftServerLin": "cd {PATH/TO/SERVERFOLDER}; screen -dmS minecraftServer java {-Xmx1024M} {-Xms1024M} -jar {server.jar} nogui"
-"stopMinecraftServerLin": "screen -S minecraftServer -X stuff 'stop\\n'"
-"startMinecraftServerWin": "java {-Xmx1024M} {-Xms1024M} -jar {server.jar} nogui"
-"stopMinecraftServerWin": "stop"
+Please take a look at the wiki to learn more about what's behind the code and how minecraft works!
 
-# if you are on linux you can access the minecraft server console with "sudo screen -r minecraftServer"
-```
-Personally I set up a systemctl minecraft server service (called "minecraft-server") therefore I use:
-```yaml
-"startMinecraftServerLin": "sudo systemctl start minecraft-server"
-"stopMinecraftServerLin": "sudo systemctl stop minecraft-server"
-```
-If you are the first to access to minecraft world you will have to wait *30 seconds* and then try to connect again.
-```yaml
-"minecraftServerStartupTime": 30         #any parameter more than 10s is recommended
-```
-*120 seconds* is the time (after the last player disconnected) that the script waits before shutting down the minecraft server
-```yaml
-"timeBeforeStoppingEmptyServer": 120     #any parameter more than 60s is recommended
-```  
-
------
 ### CREDITS:  
 
 Author: [gekigek99](https://github.com/gekigek99)  
