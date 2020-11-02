@@ -68,6 +68,6 @@ server `ping response `
 
 ***
 
-issue: [link](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/issues/23)  
-Implemented in commit: [8ededa2](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/commit/8ededa2c27548ee0dae00e32224c2536ab1e20e3) (version 6.9)
+issue: [link](https://github.com/gekigek99/minecraft-server-hibernation/issues/23)  
+Implemented in commit: [8ededa2](https://github.com/gekigek99/minecraft-server-hibernation/commit/8ededa2c27548ee0dae00e32224c2536ab1e20e3) (version 6.9)  
 Update header calculation in commit: [9c680be](https://github.com/gekigek99/minecraft-server-hibernation/commit/9c680beb98b94aa5e47b08315f58958cd970de63) (version 2.0.0)
