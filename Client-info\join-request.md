@@ -1,7 +1,7 @@
 version: 1.16.3  
 protocol: 753
 
-### client "server info" request:
+### client "info" request:
 
 * `b'\x10\x00\xc2\x04\t127.0.0.1c\xdd\x01'`  
 or  
@@ -12,7 +12,7 @@ In the script is not used since it may be also used in the client "try to join" 
 
 ***
 
-### client "try to join" request:
+### client "join" request:
 
 * `b'\x10\x00\xc2\x04\t127.0.0.1c\xdd\x02'`
 
