@@ -12,7 +12,8 @@
 
 The program supports minecraft vanilla and modded on linux and windows!
 
-_Please take a look at the wiki to learn more about what's behind the code and how minecraft works!_
+_Please take a look at the wiki to learn more about what's behind the code and how minecraft works!_  
+_(check also [here](https://minecraft.gamepedia.com/Classic_server_protocol) for more general info)_
 
 -----
 
