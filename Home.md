@@ -4,7 +4,11 @@
 [![mvsh - stars](https://img.shields.io/github/stars/gekigek99/minecraft-vanilla-server-hibernation?color=ffbd19)](https://github.com/gekigek99/minecraft-vanilla-server-hibernation)
 [![mvsh - release](https://img.shields.io/github/release/gekigek99/minecraft-vanilla-server-hibernation?color=05aefc)](https://github.com/gekigek99/minecraft-vanilla-server-hibernation)  
 
-[![mvsh - logo](https://user-images.githubusercontent.com/53654579/90397372-09a9df80-e098-11ea-925c-29e9bdfc0b48.png)](https://github.com/gekigek99/minecraft-vanilla-server-hibernation)  
+<p align="center" >
+    <a href="https://github.com/gekigek99/minecraft-server-hibernation" >
+        <img src="https://user-images.githubusercontent.com/53654579/90397372-09a9df80-e098-11ea-925c-29e9bdfc0b48.png" >
+    </a>
+</p>
 
 -----
 
@@ -23,4 +27,20 @@ Author: [gekigek99](https://github.com/gekigek99)
 Contributors: [najtin](https://github.com/najtin/minecraft-server-hibernation)  
 Docker branch: [lubocode](https://github.com/gekigek99/minecraft-vanilla-server-hibernation/tree/docker)  
 
-#### Remember to give a star to this repository [here](https://github.com/gekigek99/minecraft-vanilla-server-hibernation)!
+-----
+
+<p align="center" >
+    <a href="https://www.buymeacoffee.com/gekigek99" >
+        <img src="https://user-images.githubusercontent.com/53654579/98535501-81963900-2286-11eb-94a4-359adb64afe2.png" >
+    </a>
+</p>
+
+<h4 align="center" >
+    Give a star to this repository <a href="https://github.com/gekigek99/minecraft-server-hibernation" > here</a>!
+</h4>
+
+<p align="center" >
+    <a href="https://github.com/gekigek99/minecraft-server-hibernation/stargazers" >
+        <img src="https://reporoster.com/stars/gekigek99/minecraft-server-hibernation" >
+    </a>
+</p>
