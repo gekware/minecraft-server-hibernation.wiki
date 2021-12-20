@@ -11,7 +11,7 @@ There are 2 main parts in this message:
 1. header (explained below)
 2. json data (self explanatory)
 
-### Header calculation:
+### Header calculation
 
 **TXT** (for very short text, less than 255 of length):  
 message = `b'{ciao}'`  
@@ -42,7 +42,7 @@ Being a number of 2 digits with 128 possible values each, the maximum length of 
 
 ***
 
-## 2) Ping response:
+## 2) Ping response
 
 after the server has answered with the server info the client sends a packet similar to this:  
 `\t\x01\x00\x00\x00\x00\x00\x06t\xfa` (_the last 3 bytes are random_)  
